@@ -149,7 +149,9 @@ Should-haves depend on time remaining after the Must-haves pass testing and befo
 
 ## 10. Conclusion
 
-Stage 1 defines the path from a customer’s first request to the return of the item. Next I’ll estimate the Must-have tasks, sketch the key screens and check the request form with workshops.
+RepairTrack ranked first at **91/100**. The customer’s choice of workshop is what made it my strongest portfolio idea. Accepting an estimate looks like a single click, but one database transaction must assign the repair and reject the other pending offers, even when two acceptance attempts arrive together.
+
+Stage 1 established the MVP scope and delivery milestones. In Stage 2, I’ll design the database transaction, wireframe the customer and workshop screens, and set up the repository.
 
 ---
 
