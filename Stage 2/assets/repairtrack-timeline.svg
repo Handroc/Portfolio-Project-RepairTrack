@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340" role="img" aria-labelledby="title description">
+<title id="title">RepairTrack project timeline</title>
+<desc id="description">Five project stages from November 30, 2026 to March 18, 2027. Project Planning is current. Diamonds mark the milestones listed below the chart.</desc>
+<rect width="980" height="340" rx="12" fill="#101820"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#edf4fa">
+<text x="20" y="29" font-size="15" font-weight="bold">Project stages</text>
+<rect x="8" y="89" width="964" height="51" rx="6" fill="#183a38"/>
+<path d="M306.2 39 V300" stroke="#374851"/>
+<text x="306.2" y="29" text-anchor="middle" font-size="14">Dec 4</text>
+<path d="M390.9 39 V300" stroke="#374851"/>
+<text x="390.9" y="29" text-anchor="middle" font-size="14">Dec 18</text>
+<path d="M475.6 39 V300" stroke="#374851"/>
+<text x="475.6" y="29" text-anchor="middle" font-size="14">Jan 1</text>
+<path d="M560.3 39 V300" stroke="#374851"/>
+<text x="560.3" y="29" text-anchor="middle" font-size="14">Jan 15</text>
+<path d="M645.0 39 V300" stroke="#374851"/>
+<text x="645.0" y="29" text-anchor="middle" font-size="14">Jan 29</text>
+<path d="M729.7 39 V300" stroke="#374851"/>
+<text x="729.7" y="29" text-anchor="middle" font-size="14">Feb 12</text>
+<path d="M814.4 39 V300" stroke="#374851"/>
+<text x="814.4" y="29" text-anchor="middle" font-size="14">Feb 26</text>
+<path d="M899.1 39 V300" stroke="#374851"/>
+<text x="899.1" y="29" text-anchor="middle" font-size="14">Mar 12</text>
+<text x="20" y="62" font-size="17" font-weight="bold">Idea Development</text>
+<text x="20" y="81" font-size="14" fill="#b7c8d3">Nov 30 – Dec 4 · Completed</text>
+<rect x="282.0" y="61" width="30.2" height="14" rx="6" fill="#859aa5"/>
+<path d="M306.2 60 l8 8 -8 8 -8 -8 Z" fill="#ffce82" stroke="#101820" stroke-width="1.5"/>
+<text x="20" y="115" font-size="17" font-weight="bold">Project Planning</text>
+<text x="20" y="134" font-size="14" fill="#b7c8d3">Dec 7–11 · Current</text>
+<rect x="324.4" y="114" width="30.2" height="14" rx="6" fill="#55ddc5"/>
+<path d="M348.6 113 l8 8 -8 8 -8 -8 Z" fill="#ffce82" stroke="#101820" stroke-width="1.5"/>
+<text x="20" y="168" font-size="17" font-weight="bold">Technical Documentation</text>
+<text x="20" y="187" font-size="14" fill="#b7c8d3">Dec 14 – Jan 15</text>
+<rect x="366.7" y="167" width="199.6" height="14" rx="6" fill="#7eaddb"/>
+<path d="M560.3 166 l8 8 -8 8 -8 -8 Z" fill="#ffce82" stroke="#101820" stroke-width="1.5"/>
+<text x="20" y="221" font-size="17" font-weight="bold">MVP Development</text>
+<text x="20" y="240" font-size="14" fill="#b7c8d3">Jan 18 – Feb 26</text>
+<rect x="578.5" y="220" width="242.0" height="14" rx="6" fill="#7eaddb"/>
+<path d="M645.0 219 l8 8 -8 8 -8 -8 Z" fill="#ffce82" stroke="#101820" stroke-width="1.5"/>
+<path d="M687.3 219 l8 8 -8 8 -8 -8 Z" fill="#ffce82" stroke="#101820" stroke-width="1.5"/>
+<path d="M772.0 219 l8 8 -8 8 -8 -8 Z" fill="#ffce82" stroke="#101820" stroke-width="1.5"/>
+<path d="M814.4 219 l8 8 -8 8 -8 -8 Z" fill="#ffce82" stroke="#101820" stroke-width="1.5"/>
+<text x="20" y="274" font-size="17" font-weight="bold">Project Closure</text>
+<text x="20" y="293" font-size="14" fill="#b7c8d3">Mar 1–18</text>
+<rect x="832.5" y="273" width="108.9" height="14" rx="6" fill="#7eaddb"/>
+<path d="M935.4 272 l8 8 -8 8 -8 -8 Z" fill="#ffce82" stroke="#101820" stroke-width="1.5"/>
+<path d="M24 313 l7 7 -7 7 -7 -7 Z" fill="#ffce82"/>
+<text x="40" y="325" font-size="14">Key milestone</text>
+</g>
+</svg>
